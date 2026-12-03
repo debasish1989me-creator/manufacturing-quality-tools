@@ -2,6 +2,16 @@
 
 Every release, and every change made in response to a reported problem or suggestion, is recorded here.
 
+## 0.2.0 (3 December 2026) - three tools added
+
+- Tool 6, `thermal_estimate.py`: melt-pool size and cooling rate from the Rosenthal moving point-source solution;
+  weld heat input and t8/5 cooling time with thick- and thin-plate relations. Thirteen unit tests against limits
+  with known answers. Not compared with measurements.
+- Tool 7, `risk_score.py`: logistic-regression risk score fitted on development builds only, frozen in a
+  specification file and applied without refitting. Eight unit tests. Synthetic data only.
+- Tool 8, `early_stop_value.py`: energy and machine time saved or lost by an alarm, from its detection rate,
+  false alarms and lead time; reads a Tool 1 report. Eight unit tests against a case worked by hand.
+
 ## 0.1.0 (3 December 2026) - initial public draft
 
 - Tool 1, `am_indicator_eval.py`: detection rate, false alarms per 100 layers evaluated, lead time and

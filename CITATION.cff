@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these tools, please cite them as below."
-title: "Manufacturing Quality Tools: defect-risk indicator evaluation, fixed-threshold baseline, study record kit, energy per acceptable part worksheet, and weld design-for-manufacturing review checklist"
-version: "0.1.0"
+title: "Manufacturing Quality Tools: eight free tools for testing defect-risk monitoring methods, estimating thermal behaviour, and measuring scrap, rework and energy per acceptable part"
+version: "0.2.0"
 date-released: "2026-12-03"
 authors:
   - family-names: "Adhikary"
