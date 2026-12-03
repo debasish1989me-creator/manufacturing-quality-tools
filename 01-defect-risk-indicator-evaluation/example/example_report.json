@@ -1,0 +1,177 @@
+{
+  "tool": "am_indicator_eval 0.1.0",
+  "protocol": {
+    "horizon_layers": 20,
+    "alarm_rule_indicator": "indicator_score >= 0.1057",
+    "alarm_rule_baseline": "baseline_value >= 109.06",
+    "thresholds": "indicator: set on 20 development builds at a budget of 1 false alarms per 100 layers; baseline: set on 20 development builds at a budget of 1 false alarms per 100 layers",
+    "reported_on": "20 held-out builds",
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 12345
+  },
+  "heldout": {
+    "indicator": {
+      "builds": 20,
+      "defective_builds": 7,
+      "detected_builds": 7,
+      "detection_rate": 1.0,
+      "layers_evaluated": 3854,
+      "false_alarm_layers": 31,
+      "false_alarms_per_100_layers": 0.8043591074208615,
+      "lead_time_layers_median": 18,
+      "lead_time_layers_min": 16,
+      "lead_time_layers_max": 20
+    },
+    "baseline": {
+      "builds": 20,
+      "defective_builds": 7,
+      "detected_builds": 7,
+      "detection_rate": 1.0,
+      "layers_evaluated": 3854,
+      "false_alarm_layers": 44,
+      "false_alarms_per_100_layers": 1.141670991177997,
+      "lead_time_layers_median": 9,
+      "lead_time_layers_min": 4,
+      "lead_time_layers_max": 19
+    }
+  },
+  "calibration_indicator_heldout": {
+    "layers": 3854,
+    "positive_layer_rate": 0.03814218993253762,
+    "brier_score": 0.01669637800467047,
+    "brier_score_of_constant_base_rate": 0.03668736327968785,
+    "expected_calibration_error": 0.04997018681888947,
+    "reliability_table": [
+      {
+        "bin": "0.0-0.1",
+        "layers": 3679,
+        "mean_score": 0.042136123946724655,
+        "observed_rate": 0.0051644468605599346
+      },
+      {
+        "bin": "0.1-0.2",
+        "layers": 76,
+        "mean_score": 0.1257473684210526,
+        "observed_rate": 0.3815789473684211
+      },
+      {
+        "bin": "0.2-0.3",
+        "layers": 12,
+        "mean_score": 0.2541583333333333,
+        "observed_rate": 1.0
+      },
+      {
+        "bin": "0.3-0.4",
+        "layers": 6,
+        "mean_score": 0.3261833333333333,
+        "observed_rate": 1.0
+      },
+      {
+        "bin": "0.4-0.5",
+        "layers": 13,
+        "mean_score": 0.4503384615384615,
+        "observed_rate": 1.0
+      },
+      {
+        "bin": "0.5-0.6",
+        "layers": 10,
+        "mean_score": 0.53804,
+        "observed_rate": 1.0
+      },
+      {
+        "bin": "0.6-0.7",
+        "layers": 10,
+        "mean_score": 0.6459400000000001,
+        "observed_rate": 1.0
+      },
+      {
+        "bin": "0.7-0.8",
+        "layers": 20,
+        "mean_score": 0.746085,
+        "observed_rate": 1.0
+      },
+      {
+        "bin": "0.8-0.9",
+        "layers": 20,
+        "mean_score": 0.84414,
+        "observed_rate": 1.0
+      },
+      {
+        "bin": "0.9-1.0",
+        "layers": 8,
+        "mean_score": 0.9214,
+        "observed_rate": 1.0
+      }
+    ]
+  },
+  "intervals_95": {
+    "indicator": {
+      "detection_rate": [
+        1.0,
+        1.0
+      ],
+      "false_alarms_per_100_layers": [
+        0.4463178775105381,
+        1.159488878371983
+      ],
+      "lead_time_layers_median": [
+        17,
+        19.0
+      ]
+    },
+    "baseline": {
+      "detection_rate": [
+        1.0,
+        1.0
+      ],
+      "false_alarms_per_100_layers": [
+        0.8432539682539683,
+        1.4573718727228564
+      ],
+      "lead_time_layers_median": [
+        4.0,
+        17
+      ]
+    },
+    "difference": {
+      "detection_rate": [
+        0.0,
+        0.0
+      ],
+      "false_alarms_per_100_layers": [
+        -0.8199306212551246,
+        0.07403751233958533
+      ],
+      "lead_time_layers_median": [
+        1,
+        13
+      ]
+    }
+  },
+  "development": {
+    "indicator": {
+      "builds": 20,
+      "defective_builds": 8,
+      "detected_builds": 8,
+      "detection_rate": 1.0,
+      "layers_evaluated": 3910,
+      "false_alarm_layers": 38,
+      "false_alarms_per_100_layers": 0.9718670076726342,
+      "lead_time_layers_median": 16.0,
+      "lead_time_layers_min": 13,
+      "lead_time_layers_max": 19
+    },
+    "baseline": {
+      "builds": 20,
+      "defective_builds": 8,
+      "detected_builds": 8,
+      "detection_rate": 1.0,
+      "layers_evaluated": 3910,
+      "false_alarm_layers": 39,
+      "false_alarms_per_100_layers": 0.9974424552429667,
+      "lead_time_layers_median": 10.0,
+      "lead_time_layers_min": 2,
+      "lead_time_layers_max": 19
+    }
+  }
+}
